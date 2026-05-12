@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.env
+
+# FAISS generated index
+faiss_index/
+
+# Downloaded cookbook text files
+data/books/*.txt
+
+# OS
+.DS_Store
+
+# Backups
+agent_v1_backup.py

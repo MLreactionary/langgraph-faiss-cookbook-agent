@@ -1,0 +1,7 @@
+langgraph
+langchain
+langchain-community
+langchain-ollama
+faiss-cpu
+python-dotenv
+requests
